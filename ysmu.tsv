@@ -49,7 +49,7 @@ folder	اسم: مُجَلَّد (ج: مجلدات).	directory file	folder
 forum, fora	اسم: منتدى (ج: منتديات).		forum fora	
 function	اسم: دالّة (ج: دوال).	procedure	function	
 geolocate, geolocation	الاسم: مَوضِع جُغرافيّ (ج: مَواضِع جُغرافِيّة).  والفعل: حَدَّدَ المَوضِعَ جُغرافِيًّا يُحَدِّده فهو مُحَدِّدٌ المَوضِعَ جُغرافِيًّا، والمصدر: تحديد الموضعِ الجغرافيّ، والأمر: حَدِّد المَوضِعَ جُغرافِيًّا، والمفعول: حُدِّد المَوضِعَ جُغرافِيًّا يُحَدَّد فهو مُحَدَّدٌ المَوضِعَ جُغرافِيًّا.	@ locate	geolocate geolocation	geolocating
-graphics processing unit (GPU)	اسم: مُعالِج رسوميات (ج: معالجات رسوميات).	central_processing_unit	graphics_processing_unit GPU	
+graphics processing unit (GPU)	اسم: مُعالِج رسوميات (ج: معالجات رسومية).	central_processing_unit	graphics_processing_unit GPU	
 hardware	اسم: عِتاد.	software	hardware	
 high contrast	الصفة: عالي التبايُن، عالية التبايُن.  الاسم: تبايُن عالٍ، التبايُن العالي.	@ contrast	high_contrast	
 instance	اسم: نُسْخَة (ج: نُسَخ).	@ copy	instance	
