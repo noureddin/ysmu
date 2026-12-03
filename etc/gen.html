@@ -1,0 +1,146 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<title>صياغة ترجمات معجم يسمو</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root { font-size: 200% }
+@media (prefers-color-scheme: dark) {
+  body, input, select { background: black; color: silver }
+}
+select, input { font: inherit; width: 5em; border-radius: 0.2em }
+input[type="checkbox"] { width: 1.15em; height: 1.15em }
+label { display: block; margin: 0.5em }
+</style>
+</head>
+<body>
+  <label>الجذر:&thinsp;<input class=root></label>
+  <label>الوزن:&thinsp;<select class=meter>
+    <option>إفعال</option>
+    <option>تفعيل</option>
+    <option>مفاعلة</option>
+    <option>افتعال</option>
+    <option>فعللة</option>
+  </select></label>
+  <label>متعدي:&thinsp;<input type=checkbox class=transitive></label>
+  <!-- <label>متعدي&nbsp;بنفسه:&thinsp;<input type=checkbox class=transitive></label> -->
+  <!-- <label>متعدي&nbsp;بحرف&nbsp;جر:&thinsp;<input class=preposition></label> -->
+  <label>متتمه:&thinsp;<input class=complement></label>
+  <p class=res></p>
+<script>
+'use strict'
+const Q = (sel) => document.querySelector(sel)
+const el_root = Q('.root')
+const el_meter = Q('.meter')
+const el_transitive = Q('.transitive')
+// const el_preposition = Q('.preposition')
+const el_complement = Q('.complement')
+const el_res = Q('.res')
+
+onload =
+el_root.oninput = el_meter.oninput = el_transitive.oninput = el_complement.oninput =
+el_root.onchange = el_meter.onchange = el_transitive.onchange = el_complement.onchange = () => {
+  let ret = ""
+  const R = el_root.value.split("")
+  if (R.length < 3 || R.length > 4) { return }
+  // I used ضظغ for simpler text substitutions
+  if (el_meter.value === 'إفعال') {
+    ret = 'أضظَغَ يُضظِغ إضظاغًا فهو مُضظِغ، والأمر: أَضظِغْ'
+    if (el_transitive.checked) { ret += '، والمفعول: أُضظِغَ يُضظَغ فهو مُضظَغ' }
+    ret += '.'
+    ret = ret
+      .replace(/ض/g, 'A') .replace(/ظ/g, 'B') .replace(/غ/g, 'C')
+      .replace(/A/g, R[0]) .replace(/B/g, R[1]) .replace(/C/g, R[2])
+      // FOR: الأجوف، مثل دير (إدارة) وقوم (إقامة)
+      .replace(/اَ|وَ/g, 'ا').replace(/اِ|وِ/g, 'ي')  // تصريفات الأجوف
+      .replace(/ي(.ْ)/g, '\u0650$1')  // أمر الأجوف
+      .replace(/[او]ا(.)ًا/g, 'ا$1ةً')  // مصدر الأجوف
+      // FOR: الناقص مثل ومي وجري وأتي (كلاهما بالياء)
+      .replace(/ايًا/g, 'اءً').replace(/يًا/g, 'ءً')
+      .replace(/إو/g, 'إي')
+      .replace(/\u064eي\u064e?([ .])/g, '\u064eى$1')  // fatha
+      .replace(/\u0650يْ/g, '\u0650')  // kasra
+      .replace(/أ\u064e?أ/g, 'آ')
+      .replace(/إأ/g, 'إي')
+      .replace(/\u064fأ(?!\u0650)/g, '\u064fؤ')  // أتي، أمن
+  }
+  else if (el_meter.value === 'تفعيل') {
+    ret = 'ضَظَّغَ يُضَظِّغ تضظيغًا فهو مُضَظِّغ، والأمر: ضَظِّغ'
+    if (el_transitive.checked) { ret += '، والمفعول: ضُظِّغ يُضَظَّغ فهو مُضَظَّغ' }
+    ret += '.'
+    ret = ret
+      .replace(/ض/g, 'A') .replace(/ظ/g, 'B') .replace(/غ/g, 'C')
+      .replace(/A/g, R[0]) .replace(/B/g, R[1]) .replace(/C/g, R[2])
+      .replace(/\u064fأ(?!\u0650)/g, '\u064fؤ')  // أمن
+      .replace(/ييًا/g, 'يةً')  // مصدر الناقص
+  }
+  else if (el_meter.value === 'مفاعلة') {
+    ret = 'ضاظَغَ يُضاظِغ مُضاظَغةً فهو مُضاظِغ، والأمر: ضاظِغْ'
+    if (el_transitive.checked) { ret += '، والمفعول: ضوظِغَ يُضاظَغ فهو مُضاظَغ' }
+    ret += '.'
+    ret = ret
+      .replace(/ض/g, 'A') .replace(/ظ/g, 'B') .replace(/غ/g, 'C')
+      .replace(/A/g, R[0]) .replace(/B/g, R[1]) .replace(/C/g, R[2])
+      .replace(/\u064eي\u064e?([ .])/g, '\u064eى$1')  // fatha
+      .replace(/\u064eي/g, '\u064eا')  // fatha
+      .replace(/\u0650يْ/g, '\u0650')  // kasra
+      .replace(/ا[أء]\u064e/g, 'اءَ')
+      .replace(/[أء]\u0650/g, 'ئ\u0650')
+  }
+  else if (el_meter.value === 'افتعال') {
+    ret = 'اضتَظَغَ يَضتَظِغ اضتِظاغًا فهو مضتَظِغ، والأمر: اضتَظِغْ'
+    if (el_transitive.checked) { ret += '، والمفعول: اُضتُظُغَ يُضتَظَغ فهو مُضتَظَغ' }
+    ret += '.'
+    if (R[0] === 'ص') { ret = ret.replace(/ت/g, 'ط') }  // صبر، صفي
+    // TODO: قرأ and طغي and شري
+    ret = ret
+      .replace(/ض/g, 'A') .replace(/ظ/g, 'B') .replace(/غ/g, 'C')
+      .replace(/A/g, R[0]) .replace(/B/g, R[1]) .replace(/C/g, R[2])
+      .replace(/\u064eي\u064e?([ .])/g, '\u064eى$1')  // fatha
+      .replace(/ايًا/g, 'اءً').replace(/يًا/g, 'ءً')
+      .replace(/\u0650يْ/g, '\u0650')  // kasra
+      .replace(/\u0650ي/g, 'ي')  // kasra
+      .replace(/وت/g, 'تّ')  // وصل=اتصال
+      .replace(/\u0650[وي][\u064e-\u0650]?/g, 'ي')
+      .replace(/\u064e[وي][\u064e-\u0650]?/g, 'ا')
+      .replace(/\u064fو[\u064e-\u0650]?/g, 'و')  // damma
+      .replace(/\u064fي[\u064e-\u0650]?/g, 'ي')
+      .replace(/ا(.\u0652)/g, '\u064e$1')  // sukun in أمر الأجوف like حوط and بيع
+  }
+  else if (el_meter.value === 'فعللة') {
+    ret = 'ضَظْغَثَ يُضَظْغِث ضَظْغَثةً فهو مُضَظْغِث، والأمر: ضَظْغِثْ'
+    if (el_transitive.checked) { ret += '، والمفعول: ضُظْغِثَ يُضَظْغَث فهو مُضَظْغَث' }
+    ret += '.'
+    ret = ret
+      .replace(/ض/g, 'A') .replace(/ظ/g, 'B') .replace(/غ/g, 'C')  .replace(/ث/g, 'D')
+      .replace(/A/g, R[0]) .replace(/B/g, R[1]) .replace(/C/g, R[2]) .replace(/D/g, R[3])
+      // // FOR: الأجوف، مثل دير (إدارة) وقوم (إقامة)
+      // .replace(/اَ|وَ/g, 'ا').replace(/اِ|وِ/g, 'ي')  // تصريفات الأجوف
+      // .replace(/ي(.ْ)/g, '\u0650$1')  // أمر الأجوف
+      // .replace(/[او]ا(.)ًا/g, 'ا$1ةً')  // مصدر الأجوف
+      // // FOR: الناقص مثل ومي وجري وأتي (كلاهما بالياء)
+      // .replace(/ايًا/g, 'اءً').replace(/يًا/g, 'ءً')
+      // .replace(/إو/g, 'إي')
+      // .replace(/\u064eي\u064e?([ .])/g, '\u064eى$1')  // fatha
+      // .replace(/\u0650يْ/g, '\u0650')  // kasra
+      // .replace(/أ\u064e?أ/g, 'آ')
+      // .replace(/إأ/g, 'إي')
+      .replace(/\u064fأ(?!\u0650)/g, '\u064fؤ')  // أليفة
+      .replace(/\u064f[وي]\u0652/g, '\u064fو')  // مفعول حوسبة، حيدرة
+  }
+  // حفظ، فصل
+  // جدول، برمج
+  // استوثق
+  if (el_complement.value) {
+    ret = ret.replace(/\S+ /, '$& '+el_complement.value+' ')
+    ret = ret.replace(/والمفعول: \S+ /, '$& '+el_complement.value+' ')
+    ret = ret.replace(/(فهو \S+)([.،])/, '$1\u064c '+el_complement.value+'$2')  // dammatan
+    ret = ret.replace(/(والأمر: \S+)(،)/, '$1 '+el_complement.value+'$2')
+  }
+  el_res.innerHTML = ret
+}
+</script>
+</body>
+</html>
+
