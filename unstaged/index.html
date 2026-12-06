@@ -48,11 +48,14 @@
   <a href="#blob" title="‫اسم: كُتْلَة رَقْمِيَّة (ج: كُتَل رَقْمِيَّة).‬" data-spell="">blob</a>
   <a href="#chroot" title="‫الاسم: جَذر بَديل (ج: جُذور بَديلة).  الفعل: بدّل الجذر، يُبدّل الجذر، تبديل الجذر.‬" data-spell="">chroot</a>
   <a href="#cursor" title="‫اسم: مُؤَشِّر (ج: مُؤَشِّرَات).‬" data-spell="">cursor</a>
-  <a href="#hook" title="‫اسم: خُطَّاف (ج: خَطاطيف).‬" data-spell="">hook</a>
+  <a href="#form" title="‫⸨في المستندات والواجهات الرسومية⸩  اسم: نموذج [طلب] (ج: نماذج).  ⸨في تصميم الواجهات الرسومية⸩  اسم: نموذج [نافذة] (ج: نماذج).‬" data-spell="">form</a>
+  <a href="#hexadecimal" title="‫صفة: سداسي عشري، ستعشري [قيد النقاش].‬" data-spell="">hexadecimal (hex)</a>
+  <a href="#hook" title="‫اسم: خُطَّاف (ج: خَطاطيف)، أو مِشْبَك (ج: مَشابِك).‬" data-spell="">hook</a>
   <a href="#internationalize" title="‫الاسم: تدويل.  الفعل: دَوَّل يُدَوِّل تدويلًا، والأمر: دَوِّل، والمفعول: دُوِّل يُدَوَّل فهو مُدَوَّل.‬" data-spell="internationalise internationalisation internationalised internationalising internationalized internationalizing">internationalize, internationalization (i18n)</a>
   <a href="#localize" title="‫الاسم: توطين.  الفعل: وَطَّن يُوَطِّن توطينًا، والأمر: وَطِّن، والمفعول: وُطِّن يُوَطَّن فهو مُوَطَّن.‬" data-spell="localise localisation localised localising localized localizing">localize, localization (l10n)</a>
   <a href="#pointer" title="‫⸨للفأرة⸩ مُؤَشِّر (ج: مُؤَشِّرَات).  ⸨في البرمجة⸩ مُشِير (ج: مُشِيرَات).  ⸨في أنظمة إدارة النسخ⸩ إشارة (ج: إشارات).‬" data-spell="">pointer</a>
   <a href="#reference" title="‫⸨في البرمجة⸩ مُحِيل (ج: مُحِيلَات).‬" data-spell="">reference</a>
+  <a href="#string" title="‫اسم: سلسلة نصية، سلسلة مِحرَفية، أُحروفة [قيد النقاش].‬" data-spell="">string</a>
   <a href="#technology" title="‫اسم: تِقانة (ج: تقانات).  صفة: تِقانيّ، تِقانيّة.‬" data-spell="">technology</a>
   <p class="emptytoc blurred" style="display:none">ما من مصطلحات توافق تصفيتك</p>
 </section>
@@ -60,17 +63,17 @@
 <hr class="rm"><article><span class="anch" id="binary"><h2><a dir="ltr" href="#binary">binary</a></h2></span>
 <p class="main"><i>⦗للأعداد والعوامل⦘</i> ثنائي.<br><i>⦗للملفات والبيانات⦘</i> رقمي.</p>
 <hr class="rm">
-<p>نقول عدد ثنائي وعدد عشري (decimal) وعدد ستعشري (hexadecimal) وعدد ثُماني (octal).<br>
+<p>نقول عدد ثنائي وعدد <a href="../candidate/#decimal">عشري</a> وعدد <a href="#hexadecimal">ستعشري</a> وعدد <a href="../candidate/#octal">ثُماني</a>.<br>
 ومنها أن العدد العشري 4 يُمثَّل في نظام الأعداد الثنائية 100.</p>
-<p>أما للملفات والبيانات، فنقول رقمي. وهذا لأنها عكس «نصي».<br>
+<p>أما للملفات والبيانات، فنقول رقْمي. وهذا لأنها عكس «نصي».<br>
 فالبيانات، وبالتبعية الملفات، تُقسم غالبا إلى نوعين: بيانات نصية، وبيانات غير نصية.</p>
 <p>البيانات النصية هي التي لا تحتوي إلا على «نصوص»، أما البيانات غير النصية فهي تحتوي على «كل شيء آخر»: الصور والصوتيات والبرامج التنفيذية، إلخ.</p>
-<p>هذا التفريق تفريق عملي بحت. فأغلب الأوقات الفرق الوحيد في تعامل البرامج مع النوعين هو اعتبار وجود ال<a href="../candidate/#char">مِحرَف</a> الصفري (<code dir="ltr">U+0000</code>) من عدمه، فهو غير موجود في البيانات النصية لكن قد يوجد في البيانات الرقمية.</p>
-<p>فرق آخر هو معاملة سلسلة (string) إنهاء السطر على أنظمة التشغيل المختلفة، فويندوز يستعمل السلسلة CRLF (أي <code dir="ltr">"\r\n"</code> في الكثير من لغات البرمجة)، ولكن الأنظمة اليونكسية مثل ماك (منذ Mac OS X) وغنو/لينكس وأنظمة BSD الحرة وغيرهم، جميعها تستعمل مِحرَف LF (<code dir="ltr">U+000A</code>، أي <code dir="ltr">"\n"</code>) وحده. أما مِحرَف CL (<code dir="ltr">U+000D</code>، أي <code dir="ltr">"\r"</code>) فله سلوك آخر على هذه الأنظمة.</p>
-<p>يظهر هذا الفرق عند فتح الملفات في عدد من لغات البرمجة: الوضع النصي (text) يحوّل سلسلة إنهاء السطر عند القراءة من الملف أو الكتابة إليه إلى ما يستعمله نظام تشغيلك الذي تشغّل عليه البرنامج. وفي الوضع الرقمي (binary) تكون القراءة والكتابة أمينة بغير تحويل أي مِحرَف. (ويظهر هذا في FTP، خصوصا لأن بعض البرامج تفترض الوضع النصي ما لم تغيره إلى الرقمي باختيار صريح، فتتدمر الملفات التنفيذية وغيرها عند النقل.)<br>
-(فرق آخر عند فتح الملفات بالوضع النصي هو إمكانية تحديد ترميز المحارف (character encoding)، بل وجوب تحديده.)</p>
-<p>(وهذا التفريق أيضا له سبب تاريخي: كانت النصوص بترميز ASCII، الذي استعمل وقتئذٍ ٧ بِتّات فقط، وتستعمل الملفات الرقمية دوما ٨ بتّات.)</p>
-<p>الواقع أن البيانات النصية (text data) جزء من البيانات الرقمية (binary data)، ولكن لها معاملة خاصة نظرا لطبيعتها.<br>
+<p>هذا التفريق تفريق عملي بحت. فأغلب الأوقات الفرق الوحيد في تعامل البرامج مع النوعين هو اعتبار وجود ال<a href="../candidate/#character">مِحرَف</a> الصفري (<code dir="ltr">U+0000</code>) من عدمه، فهو غير موجود في البيانات النصية لكن قد يوجد في البيانات الرقمية.</p>
+<p>فرق آخر هو معاملة <a href="#string">سلسلة</a> إنهاء السطر على <a href="../#operating_system">أنظمة التشغيل</a> المختلفة، فويندوز يستعمل السلسلة CRLF (أي <code dir="ltr">"\r\n"</code> في الكثير من لغات البرمجة)، ولكن الأنظمة اليونكسية مثل ماك (منذ Mac OS X) وغنو/لينكس وأنظمة BSD الحرة وغيرهم، جميعها تستعمل مِحرَف LF (<code dir="ltr">U+000A</code>، أي <code dir="ltr">"\n"</code>) وحده. أما مِحرَف CL (<code dir="ltr">U+000D</code>، أي <code dir="ltr">"\r"</code>) فله سلوك آخر على هذه الأنظمة.</p>
+<p>يظهر هذا الفرق عند فتح <a href="../#file">الملفات</a> في عدد من لغات البرمجة: <a href="../#mode">الوضع</a> النصي (text) يحوّل سلسلة إنهاء السطر عند القراءة من الملف أو الكتابة فيه إلى ما يستعمله نظام تشغيلك الذي تشغّل عليه <a href="../#program">البرنامج</a>. وفي الوضع الرقمي (binary) تكون القراءة والكتابة أمينة بغير تحويل أي مِحرَف. (ويظهر هذا في FTP خصوصا لأن بعض البرامج تفترض الوضع النصي ما لم تغيره إلى الرقمي باختيار صريح، فتتدمر الملفات التنفيذية وغيرها عند النقل.)<br>
+(فرق آخر عند فتح الملفات بالوضع النصي هو إمكانية تحديد <a href="../candidate/#character_encoding">ترميز المحارف</a>، بل وجوب تحديده.)</p>
+<p>(وهذا التفريق أيضا له سبب تاريخي: كانت النصوص بترميز ASCII، الذي استعمل وقتئذٍ ٧ <a href="../candidate/#bit">بِتّات</a> فقط، وتستعمل الملفات الرقمية دوما ٨ بتّات.)</p>
+<p>الواقع أن <a href="../candidate/#data">البيانات</a> النصية (text data) جزء من البيانات الرقمية (binary data)، ولكن لها معاملة خاصة نظرا لطبيعتها.<br>
 والجميل أن المصطلح العربي يحمل هذا المعنى أيضا، بل يجعله أوضح.</p>
 </article>
 <hr class="rm"><article><span class="anch" id="blob"><h2><a dir="ltr" href="#blob">blob</a></h2></span>
@@ -101,12 +104,30 @@
   <li><a dir="ltr" href="#pointer">pointer</a></li>
 </ul>
 </article>
-<hr class="rm"><article><span class="anch" id="hook"><h2><a dir="ltr" href="#hook">hook</a></h2></span>
-<p class="main"><i class="pos">اسم:</i> خُطَّاف (ج: خَطاطيف).</p>
+<hr class="rm"><article><span class="anch" id="form"><h2><a dir="ltr" href="#form">form</a></h2></span>
+<p class="main">⸨في المستندات والواجهات الرسومية⸩<br><i class="pos">اسم:</i> نموذج [طلب] (ج: نماذج).<br>⸨في تصميم الواجهات الرسومية⸩<br><i class="pos">اسم:</i> نموذج [نافذة] (ج: نماذج).</p>
 <hr class="rm">
-<p>وهي الحديدة المعوجة التي تعلّق فيها الأشياء.</p>
+<p>لها معنيان في التقانة. أشهرهما امتداد المعنى المستعمل في <a rel="noreferrer noopener" href="https://en.wikipedia.org/wiki/Form_(document)">المستندات</a>: ورقة ذات خانات لإدخال البيانات. ومثلها <a rel="noreferrer noopener" href="https://en.wikipedia.org/wiki/HTML_form">نماذج HTML</a>.</p>
+<p>أما المعنى الآخر فهو معنًى محدود ببعض أنظمة بناء البرامج الرسومية، وتعني فيه <a rel="noreferrer noopener" href="https://en.wikipedia.org/wiki/Form_(programming)">نماذج النافذة</a>، أي: تخطيط الشيء الذي سيكون <a href="../#window">نافذةً</a> عند تشغيل البرنامج.</p>
+</article>
+<hr class="rm"><article><span class="anch" id="hexadecimal"><span class="anch" id="hex"><h2><a dir="ltr" href="#hexadecimal">hexadecimal (hex)</a></h2></span></span>
+<p class="main"><i class="pos">صفة:</i> سداسي عشري، ستعشري [قيد النقاش].</p>
+<hr class="rm">
+<p class="seealso">انظر أيضا:</p><ul>
+  <li><a dir="ltr" href="#binary">binary</a></li>
+  <li><a dir="ltr" href="../candidate/#octal">octal (oct)</a></li>
+  <li><a dir="ltr" href="../candidate/#decimal">decimal (dec)</a></li>
+  <li><a dir="ltr" href="#hexadecimal">hexadecimal (hex)</a></li>
+</ul>
+</article>
+<hr class="rm"><article><span class="anch" id="hook"><h2><a dir="ltr" href="#hook">hook</a></h2></span>
+<p class="main"><i class="pos">اسم:</i> خُطَّاف (ج: خَطاطيف)، أو مِشْبَك (ج: مَشابِك).</p>
+<hr class="rm">
+<p>والخطاف هو الحديدة المعوجة التي تعلّق فيها الأشياء.</p>
 <p>وتستعمل في البرمجيات لأنها المواضع التي يمكن إضافة أوامر إليها (أو تعلق عليها، مجازا).</p>
 <p>والجمع «خطاطيف» وليس «خطافات».</p>
+<hr>
+<p>أما «مِشْبَك» فهي اختيار معجم <a rel="noreferrer noopener" href="https://archive.org/details/CAI1980ENAR/page/n76/mode/1up">ألفاظ الحضارة ومصطلحات الفنون</a> (١٩٨٠م) من مجمع اللغة العربية بالقاهرة لمعنًى قريبٍ في الصناعات.</p>
 </article>
 <hr class="rm"><article><span class="anch" id="internationalize"><span class="anch" id="internationalization"><span class="anch" id="i18n"><h2><a dir="ltr" href="#internationalize">internationalize, internationalization (i18n)</a></h2></span></span></span>
 <p class="main"><i class="pos">الاسم:</i> تدويل.<br><i class="pos">الفعل:</i> دَوَّل يُدَوِّل تدويلًا، والأمر: دَوِّل، والمفعول: دُوِّل يُدَوَّل فهو مُدَوَّل.</p>
@@ -137,6 +158,13 @@
 <p>كلمة reference في سياق الكتب تعني الكتاب الذي نرجع إليه للبحث عن معلومة، فترجمته إلى «مرجع» عندئذٍ صحيحة. وهذا يشمل ما يكافئها كالمواقع. لكن في سياق البرمجة، الـreference لا يَرجع إلى شيء، بل يُرجعنا نحن أو يُحيلنا إلى شيء (refer to)، فترجمته إلى «مُحيل» أفضل.</p>
 <p class="seealso">انظر أيضا:</p><ul>
   <li><a dir="ltr" href="#pointer">pointer</a></li>
+</ul>
+</article>
+<hr class="rm"><article><span class="anch" id="string"><h2><a dir="ltr" href="#string">string</a></h2></span>
+<p class="main"><i class="pos">اسم:</i> سلسلة نصية، سلسلة مِحرَفية، أُحروفة [قيد النقاش].</p>
+<hr class="rm">
+<p class="seealso">انظر أيضا:</p><ul>
+  <li><a dir="ltr" href="../candidate/#character">character (char)</a></li>
 </ul>
 </article>
 <hr class="rm"><article><span class="anch" id="technology"><h2><a dir="ltr" href="#technology">technology</a></h2></span>
@@ -201,6 +229,8 @@
     '#application_programming_interface': '../?#application_programming_interface',
     '#api': '../?#application_programming_interface',
     '#architecture': '../candidate/?#architecture',
+    '#argument': '../candidate/?#argument',
+    '#arg': '../candidate/?#argument',
     '#array': '../candidate/?#array',
     '#artificial': '../experimental/?#artificial',
     '#artificial_intelligence': '../experimental/?#artificial_intelligence',
@@ -224,8 +254,9 @@
     '#byte': '../experimental/?#byte',
     '#central_processing_unit': '../?#central_processing_unit',
     '#cpu': '../?#central_processing_unit',
-    '#char': '../candidate/?#char',
-    '#character': '../candidate/?#char',
+    '#character': '../candidate/?#character',
+    '#char': '../candidate/?#character',
+    '#character_encoding': '../candidate/?#character_encoding',
     '#chat': '../experimental/?#chat',
     '#check_in': '../?#check_in',
     '#chip': '../?#chip',
@@ -254,6 +285,9 @@
     '#copy': '../?#copy',
     '#crypto-': '../?#crypto-',
     '#cryptocurrency': '../?#cryptocurrency',
+    '#data': '../candidate/?#data',
+    '#decimal': '../candidate/?#decimal',
+    '#dec': '../candidate/?#decimal',
     '#deep_learning': '../?#deep_learning',
     '#design': '../candidate/?#design',
     '#develop': '../candidate/?#develop',
@@ -291,6 +325,8 @@
     '#high_contrast': '../?#high_contrast',
     '#immutable': '../experimental/?#immutable',
     '#immutability': '../experimental/?#immutable',
+    '#information': '../candidate/?#information',
+    '#info': '../candidate/?#information',
     '#instance': '../?#instance',
     '#integer': '../?#integer',
     '#interview': '../?#interview',
@@ -326,12 +362,16 @@
     '#network': '../?#network',
     '#notify': '../?#notify',
     '#notification': '../?#notify',
+    '#octal': '../candidate/?#octal',
+    '#oct': '../candidate/?#octal',
     '#octet': '../?#octet',
     '#odd': '../?#odd',
     '#one-time': '../experimental/?#one-time',
     '#operating_system': '../?#operating_system',
     '#os': '../?#operating_system',
     '#option': '../candidate/?#option',
+    '#parameter': '../candidate/?#parameter',
+    '#param': '../candidate/?#parameter',
     '#paste': '../?#paste',
     '#path': '../?#path',
     '#permission': '../?#permission',

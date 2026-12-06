@@ -1,0 +1,18 @@
+{{في البرمجة}} اسم: مُعطى (ج: معطيات).
+
+من <<{{##foldoc##}}||https://foldoc.org/argument>>:
+
+''''
+(Or "arg") A value or reference passed to a function, procedure, subroutine, command or program, by the caller.
+
+فهي «٩» في التعبير: «تربيع(٩)»، التي تعريفها قد يكون مثل:
+
+""""
+دالة تربيع(ن) = ن × ن
+
+أما «ن» نفسها فتسمى <<الوسيط::parameter>>.
+
+**انتبه:** ”actual argument“ ترادف ”argument“ المجرّدة من الصفة (أي: «معطى»). أما ”formal argument“ فترادف ”<<::parameter>>“ («وسيط [الدالة]»). لا تستعمل هذين الاسمين الموصوفين؛ بل قل: «معطى» و«وسيط» مجرّدين من الوصف.
+
+::::
+parameter

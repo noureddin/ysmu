@@ -1,0 +1,18 @@
+اسم: وَسيط (ج: وُسطاء).
+
+من <<{{##foldoc##}}||https://foldoc.org/parameter>>:
+
+''''
+A name in a function or subroutine definition that is replaced by, or bound to, the corresponding actual argument when the function or subroutine is called. In many languages formal arguments behave like local variables which get initialised on entry.
+
+فهي «ن» في تعريف دالة مثل:
+
+""""
+دالة تربيع(ن) = ن × ن
+
+وإذا استعملناها في تعبير مثل «تربيع(٩)»، فإن «٩» تسمى <<المعطى::argument>>.
+
+**انتبه:** ”formal argument“ ترادف ”<<::parameter>>“ («وسيط [الدالة]»). أما ”actual argument“ فترادف ”argument“ المجرّدة من الصفة (أي: «معطى»). لا تستعمل هذين الاسمين الموصوفين؛ بل قل: «وسيط» و«معطى» مجرّدين من الوصف.
+
+::::
+argument
