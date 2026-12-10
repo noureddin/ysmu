@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # معجم يسمو للمصطلحات التقنية الحديثة
 
 <img align="left" width="80" height="80" alt="شعار معجم يسمو" src="etc/favicon.svg">
@@ -52,6 +54,7 @@
 مع حرف العين [بالخط الأميري](https://www.amirifont.org/).
 واُستعمل [ضاغط نانو من Vecta](https://vecta.io/nano) لتصغير حجم ملفه.
 
+</div>
 
 ## License
 
@@ -62,6 +65,8 @@ And a derivative project must use a name that isn't "Ysmu" and doesn't include "
 The logo is the two U+1F304 files from [Twemoji](https://twemoji.twitter.com/) under the terms of CC-BY 4.0,
 with the letter Ayin from [the Amiri font](https://www.amirifont.org/).
 And its file size is reduced with [Vecta's Nano compressor](https://vecta.io/nano).
+
+<div dir="rtl">
 
 ## مراحل المصطلحات
 
@@ -113,7 +118,7 @@ And its file size is reduced with [Vecta's Nano compressor](https://vecta.io/nan
 
 تحتوي مجلدات المصطلحات (مثل مجلد `w`) على ملف لكل مصطلح إنجليزي، بحروف صغيرة، وبشرطة سفلية (`_`) بدلا من المسافة إن وجدت.
 
-يتكون ملف كل مصطلح من نص عادي، فقرته الأولى هي الترجمة المختصرة التي تعرضها المعاجم، وهي التى توضع في «ملف المعجم المختصر».
+يتكون ملف كل مصطلح من نص عادي، فقرته الأولى هي الترجمة المختصرة التي تعرضها المعاجم، وهي التي توضع في «ملف المعجم المختصر».
 
 وتُتبع الفقرة الأولى بفقرات تشرح سبب اختيار هذا المصطلح أو توضح أمثلة على استعماله أو ما يناسب عموما.
 
@@ -131,7 +136,7 @@ And its file size is reduced with [Vecta's Nano compressor](https://vecta.io/nan
 
 <li><p dir="rtl">كل مادة في سطر واحد، والسطر ينتهي بمحرف فصل الأسطر LF (أي <code dir="ltr">\n</code>).
 
-<li><p dir="rtl">المادة خمسة خانات مفصولة بمسافة جدولة (أي <code dir="ltr">\t</code>). والخانات الفارغة تبقى حولها مسافتها.
+<li><p dir="rtl">المادة خمس خانات مفصولة بمسافة جدولة (أي <code dir="ltr">\t</code>). والخانات الفارغة تبقى حولها مسافتها.
 
 <li><p dir="rtl">الخانة الأولى هي اسم المادة الإنجليزية، مثلما تظهر في ترويستها وفي جدول المصطلحات والتصفية في أول كل صفحة. فلها أربع صور:
 
@@ -158,9 +163,9 @@ And its file size is reduced with [Vecta's Nano compressor](https://vecta.io/nan
 
 <p dir="rtl">إذا كان المصطلح المرتبط الأول هو <code dir="ltr">@</code>، فإن لهذه المادة شرحًا في معجم يسمو.
 
-<p dir="rtl">المصطلحات الأخرى بغير مسافة (بالشرطة السفية بدلا منها).
+<p dir="rtl">المصطلحات الأخرى بغير مسافة (بالشرطة السفلية بدلا منها).
 
-<li><p dir="rtl">الخانة الرابعة هي كلمات المادة، التي في الخانة الأولى، بغير مسافة في الكلمة الواحدة (بالشرطة السفية بدلا منها)، ومفصولة بمسافة.
+<li><p dir="rtl">الخانة الرابعة هي كلمات المادة، التي في الخانة الأولى، بغير مسافة في الكلمة الواحدة (بالشرطة السفلية بدلا منها)، ومفصولة بمسافة.
 
 <p dir="rtl">مثلا مادة 2FA خانتها الرابعة: <code dir="ltr">two-factor_authentication 2FA</code>.
 
@@ -180,3 +185,5 @@ And its file size is reduced with [Vecta's Nano compressor](https://vecta.io/nan
 - تُستخدم في الروابط الداخلية (داخل مرحلة المعجم الواحدة) والروابط الثابتة (روابط `/link/`) **إضافةً إلى** الاسم الطويل.
 - تُذكر في العنوان وأسماء الروابط بعد الاسم الطويل.
 
+
+</div>
